@@ -1,0 +1,71 @@
+
+### ABSTRACT
+The files on the computer system are kept in plain form, and third parties who access the disk via physical or network can read this data. A file encryption library will be developed within the scope of the project and will enable encrypt/decrypt operations of encrypted files in a certain format. Since the files are large-scale data, CUDA will be used to make this process faster and encryption will be performed on the GPU.
+
+### 1 INTRODUCTION
+Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
+
+Cuda ...
+
+To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today.
+
+
+### 2 PROJECT RELATED SECTIONS
+Our work in our project is divided into two important sections. One is Cuda and the other is Encryption.
+### 2.1 CUDA
+
+
+
+
+
+
+
+
+
+
+### 2.2 ENCRYPTION
+Encryption is an encryption process to prevent data from being read by people and other computers and to prevent the original content from being accessed.
+
+Each Encrypt operation is performed according to a specific algorithm and the encrypted data can be made readable with a simple solver. Encrypting data appears to be pointless until decrypted and is nonfunctional.
+
+### 2.2.1 SYMMETRIC ENCRYPTION
+Symmetric encryption is an encryption scheme in which the same key is used to both encrypt and decrypt messages. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric key algorithms are widely applied to improve data security in various computer systems.
+
+Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
+
+
+ 
+If the encryption scheme is strong enough, the only way for a person to read or access information in the ciphertext is to use the key to decrypt it. The decryption process consists essentially of converting the encrypted text back to plain text.
+
+The security of symmetric cryptosystems is based on how difficult it is to estimate the key corresponding to the system by applying brute force. For example, it takes billions of years to estimate a 128-bit key using ordinary computer hardware. The longer the password key, the harder it is to break it. 256-bit keys are generally considered very secure and theoretically resistant to brute force attacks by quantum computers.
+Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded.
+
+
+### 3 CONCLUSION
+In the literature review above, we have tried to explain our project by using many articles. Cuda ...
+It describes what Encryption is and what it is used for. Details and visuals about symmetric encryption are given.
+
+
+### 4 REFERENCES
+[1] https://www.tutorialspoint.com/cryptography/index.htm
+
+[2] https://www.tutorialspoint.com/internet_technologies/data_encryption.htm
+
+[3] https://intellipaat.com/blog/tutorial/ethical-hacking-cyber-security-tutorial/encryption-techniques/
+
+[4] https://tutorialsoverflow.com/how-to-make-a-file-encryption-and-decryption-tool/
+
+[5] https://gpgtools.tenderapp.com/kb/how-to/introduction-to-cryptography
+
+[6] https://towardsdatascience.com/encrypting-your-data-9eac85364cb
+
+[7] https://www.linux.com/tutorials/how-encrypt-files-within-file-manager/
+
+[8] https://lifehacker.com/a-beginners-guide-to-encryption-what-it-is-and-how-to-1508196946
+
+[9] https://www.goanywhere.com/blog/everything-you-need-to-know-about-pgp-encryption
+
+[10] https://docs.travis-ci.com/user/encrypting-files/
+
+
+
