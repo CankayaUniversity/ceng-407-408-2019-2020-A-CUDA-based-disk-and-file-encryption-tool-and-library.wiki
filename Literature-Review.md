@@ -33,8 +33,9 @@ Symmetric encryption is an encryption scheme in which the same key is used to bo
 
 Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
 
+![sadasdas](https://user-images.githubusercontent.com/48526166/70076391-ba0dab80-160f-11ea-9f84-2c0d4e84cef3.png)
 
- 
+
 If the encryption scheme is strong enough, the only way for a person to read or access information in the ciphertext is to use the key to decrypt it. The decryption process consists essentially of converting the encrypted text back to plain text.
 
 The security of symmetric cryptosystems is based on how difficult it is to estimate the key corresponding to the system by applying brute force. For example, it takes billions of years to estimate a 128-bit key using ordinary computer hardware. The longer the password key, the harder it is to break it. 256-bit keys are generally considered very secure and theoretically resistant to brute force attacks by quantum computers.
