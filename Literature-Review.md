@@ -12,7 +12,9 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 
 ### 2 PROJECT RELATED SECTIONS
 Our work in our project is divided into two important sections. One is Cuda and the other is Encryption.
+
 ### 2.1 CUDA
+![cuda](https://resmim.net/preview/yhC94w.jpg)
 
 The main task of the Graphics Processing Unit (GPU) is to display the images generated on the computer. 
 
