@@ -13,7 +13,7 @@
 ## **Abstract**
 The files on the computer system are kept in plain form, and third parties who access the disk via physical or network can read this data. A file encryption library will be developed within the scope of the project and will enable encrypt/decrypt operations of encrypted files in a certain format. Since the files are large-scale data, CUDA will be used to make this process faster and encryption will be performed on the GPU.
 
-### 1 INTRODUCTION
+## **1) Introduction**
 Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
 
 [1] CUDA is a parallel computing platform and programming model that makes using a GPU for general purpose computing simple and elegant. The developer still programs in the familiar C, C++, Fortran, or an ever expanding list of supported languages, and incorporates extensions of these languages in the form of a few basic keywords.
@@ -21,84 +21,84 @@ Nowadays, many files are shared on the internet. They must be protected and not 
 To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today.
 
 
-### 2 PROJECT RELATED SECTIONS
+## **2) Project Related Sections**
 Our work in our project is divided into two important sections. One is Cuda and the other is Encryption.
 
-### 2.1 CUDA
+### 2.1) CUDA
 ![nvidia cuda](https://user-images.githubusercontent.com/48255690/70159106-6d86a680-16c9-11ea-9a0d-8e87b5f61c06.jpg)
 
 
-The main task of the Graphics Processing Unit (GPU) is to display the images generated on the computer. 
+* The main task of the Graphics Processing Unit (GPU) is to display the images generated on the computer. 
 
-Over time, the idea of utilizing the hardware parallelism of the GPU has arisen due to insufficient wedge in the major computing problems encountered by the Central Processing Unit (CPU). 
+* Over time, the idea of utilizing the hardware parallelism of the GPU has arisen due to insufficient wedge in the major computing problems encountered by the Central Processing Unit (CPU). 
 
-CUDA (Compute Unified Device Architecture) is the parallel computing architecture that NVIDIA introduced in 2006 to take advantage of the hardware computing power of the GPU. 
+* CUDA (Compute Unified Device Architecture) is the parallel computing architecture that NVIDIA introduced in 2006 to take advantage of the hardware computing power of the GPU. 
 
-It can run on Linux, Windows and Mac Osx platforms. 
+* It can run on Linux, Windows and Mac Osx platforms. 
 
-FORTRAN is an API that supports languages such as C / C ++ and Python. Advantages over shared memory include shared memory usage, faster data readings from the GPU, and bit-level operation. 
+* FORTRAN is an API that supports languages such as C / C ++ and Python. Advantages over shared memory include shared memory usage, faster data readings from the GPU, and bit-level operation. 
 
-GPU differs from CPU in that it has a Single Instruction Multiple Data (SIMD) architecture. 
+* GPU differs from CPU in that it has a Single Instruction Multiple Data (SIMD) architecture. 
 
-While it performs CPU calculations in series, it performs GPU calculations in parallel as it is structurally parallel.
+* While it performs CPU calculations in series, it performs GPU calculations in parallel as it is structurally parallel.
 
-### 2.1.1 CUDA WORK FLOW
+### 2.1.1) CUDA Work Flow
 
-Applications developed in CUDA architecture do not only work on the GPU. First, it must be copied to the memory on the graphics card via the main memory controlled by the CPU.
+* Applications developed in CUDA architecture do not only work on the GPU. First, it must be copied to the memory on the graphics card via the main memory controlled by the CPU.
 
-The data in the GPU memory is executed by the CUDA threads and the calculation is completed in parallel and then sent back to the main memory to finish the process.
+* The data in the GPU memory is executed by the CUDA threads and the calculation is completed in parallel and then sent back to the main memory to finish the process.
 
 ![cuda flow](https://user-images.githubusercontent.com/48255690/70159238-a6bf1680-16c9-11ea-8eba-0652aa458fe4.jpg)
 
-The pieces of code running on the CPU are different from the pieces of code running on the GPU.
+* The pieces of code running on the CPU are different from the pieces of code running on the GPU.
 
-“Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called “kernel ür are executed on the GPU.
+* “Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called “kernel ür are executed on the GPU.
 
-### 2.1.2 CUDA Programming Architecture
+### 2.1.2) CUDA Programming Architecture
 
-Kernel
+* Kernel
 
-The part of a code developed in CUDA that will run on the GPU side is called ernel kernel..
+  * The part of a code developed in CUDA that will run on the GPU side is called ernel kernel..
 
-A kernel copy is created for each element of the GPU, data set. These kernel copies are called “threads..
+  * A kernel copy is created for each element of the GPU, data set. These kernel copies are called “threads..
 
-The kernel code is called by the Host and executed on the Device. The kernel code is characterized by “global..
+  * The kernel code is called by the Host and executed on the Device. The kernel code is characterized by “global..
 
-Each thread has its own ID in the block. These indices; “ThreadIdx.x”, “threadIdx.y” and “threadIdx.z”.
+  * Each thread has its own ID in the block. These indices; “ThreadIdx.x”, “threadIdx.y” and “threadIdx.z”.
 
-Thread
+* Thread
 
-Thread is the smallest programming thread in CUDA architecture. In blocks, they can be 1B, 2D or 3D.
+  * Thread is the smallest programming thread in CUDA architecture. In blocks, they can be 1B, 2D or 3D.
 
-They run the same piece of code simultaneously.
+  * They run the same piece of code simultaneously.
 
-The threads are arranged in blocks and grouped. Threads in different Blocks do not work together.
-
-
-Block 
-
-Block structure consists of parallel threads. They are unique in the grid. They can be 1B, 2D or 3D within the grid.
-
-They are arranged in groups and grouped. Each Block has its own index in the Grid. These indices are “blockIdx.x”, “blockIdx.y” and “blockIdx.z”.
-
-  They are dimensioned according to the number of rows and columns they contain and are expressed in terms of D blockDim.x ”,“ blockDim.y ”,“ blockDim.z..
-
-Grid
-
-Grid is a structure that blocks come together. Each Kernel call creates a Grid. In other words, a Grid is created for each copy of the code piece that is executed in parallel with the kernel call.
-
-These dimensions are expressed as “gridDim.x”, “gridDim.y” and “gridDim.z”. The term D gridDim ile corresponds to the term “blocksPerGrid..
+  * The threads are arranged in blocks and grouped. Threads in different Blocks do not work together.
 
 
+* Block 
+
+  * Block structure consists of parallel threads. They are unique in the grid. They can be 1B, 2D or 3D within the grid.
+
+  * They are arranged in groups and grouped. Each Block has its own index in the Grid. These indices are “blockIdx.x”, “blockIdx.y” and “blockIdx.z”.
+
+  * They are dimensioned according to the number of rows and columns they contain and are expressed in terms of D blockDim.x ”,“ blockDim.y ”,“ blockDim.z..
+
+* Grid
+
+  * Grid is a structure that blocks come together. Each Kernel call creates a Grid. In other words, a Grid is created for each copy of the code piece that is executed in parallel with the kernel call.
+
+  * These dimensions are expressed as “gridDim.x”, “gridDim.y” and “gridDim.z”. The term D gridDim ile corresponds to the term “blocksPerGrid..
 
 
 
-### 2.2 ENCRYPTION
+
+
+## **2.2) ENCRYPTION**
 Encryption is an encryption process to prevent data from being read by people and other computers and to prevent the original content from being accessed.
 
 Each Encrypt operation is performed according to a specific algorithm and the encrypted data can be made readable with a simple solver. Encrypting data appears to be pointless until decrypted and is nonfunctional.
 
-### 2.2.1 SYMMETRIC ENCRYPTION
+### 2.2.1) SYMMETRIC ENCRYPTION
 Symmetric encryption is an encryption scheme in which the same key is used to both encrypt and decrypt messages. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric key algorithms are widely applied to improve data security in various computer systems.
 
 Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
