@@ -28,6 +28,15 @@ GPU differs from CPU in that it has a Single Instruction Multiple Data (SIMD) ar
 
 While it performs CPU calculations in series, it performs GPU calculations in parallel as it is structurally parallel.
 
+### 2.1.1 CUDA WORK FLOW
+
+Applications developed in CUDA architecture do not only work on the GPU. First, it must be copied to the memory on the graphics card via the main memory controlled by the CPU.
+
+The data in the GPU memory is executed by the CUDA threads and the calculation is completed in parallel and then sent back to the main memory to finish the process.
+
+The pieces of code running on the CPU are different from the pieces of code running on the GPU.
+
+“Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called “kernel ür are executed on the GPU.
 
 
 
