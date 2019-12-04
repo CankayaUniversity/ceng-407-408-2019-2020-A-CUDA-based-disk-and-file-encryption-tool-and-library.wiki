@@ -1,5 +1,16 @@
+## **Table of Contents:**
 
-### ABSTRACT
+* [Abstract](#Abstract "Goto Abstract")
+* [Feature List](#Feature-List "Goto Feature List")
+* [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
+* [UI Sketches](#UI-Sketches "Goto UI Sketches")
+* [UML Class Diagram](#UML-Class-Diagram "Goto UML Class Diagram")
+* [Sequence Diagram](#sequence-diagram "Goto Sequence Diagram")
+* [Functions of Class Diagram](#Functions-of-Class-Diagram "Goto Functions of Class Diagram")
+* [Key Use Cases](#Key-Use-Cases "Goto Key Use Cases")
+* [Architecture](#Architecture "Goto Architecture")
+
+## **Abstract**
 The files on the computer system are kept in plain form, and third parties who access the disk via physical or network can read this data. A file encryption library will be developed within the scope of the project and will enable encrypt/decrypt operations of encrypted files in a certain format. Since the files are large-scale data, CUDA will be used to make this process faster and encryption will be performed on the GPU.
 
 ### 1 INTRODUCTION
