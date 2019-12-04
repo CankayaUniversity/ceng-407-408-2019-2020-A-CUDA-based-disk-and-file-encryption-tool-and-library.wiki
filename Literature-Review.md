@@ -14,7 +14,8 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 Our work in our project is divided into two important sections. One is Cuda and the other is Encryption.
 
 ### 2.1 CUDA
-![cuda](https://resmim.net/preview/yhC94w.jpg)
+![nvidia cuda](https://user-images.githubusercontent.com/48255690/70159106-6d86a680-16c9-11ea-9a0d-8e87b5f61c06.jpg)
+
 
 The main task of the Graphics Processing Unit (GPU) is to display the images generated on the computer. 
 
@@ -35,6 +36,8 @@ While it performs CPU calculations in series, it performs GPU calculations in pa
 Applications developed in CUDA architecture do not only work on the GPU. First, it must be copied to the memory on the graphics card via the main memory controlled by the CPU.
 
 The data in the GPU memory is executed by the CUDA threads and the calculation is completed in parallel and then sent back to the main memory to finish the process.
+
+![cuda flow](https://user-images.githubusercontent.com/48255690/70159238-a6bf1680-16c9-11ea-8eba-0652aa458fe4.jpg)
 
 The pieces of code running on the CPU are different from the pieces of code running on the GPU.
 
