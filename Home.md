@@ -1,6 +1,7 @@
 # A CUDA Based Disk and File Encryption
 
 ##  **I.** Project Description
+The files on the computer system are kept in plain form, and third parties who access the disk via physical or network can read this data. A file encryption library will be developed within the scope of the project and will enable encrypt/decrypt operations of encrypted files in a certain format. Since the files are large-scale data, CUDA will be used to make this process faster and encryption will be performed on the GPU.
 
 ##  **II.** Team Members
 
