@@ -1,7 +1,7 @@
 ## **Table of Contents:**
 
 * [Abstract](#Abstract "Goto Abstract")
-* [Feature List](#Feature-List "Goto Feature List")
+* [Introduction](#Feature-List "Goto Introduction")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
 * [UML Class Diagram](#UML-Class-Diagram "Goto UML Class Diagram")
