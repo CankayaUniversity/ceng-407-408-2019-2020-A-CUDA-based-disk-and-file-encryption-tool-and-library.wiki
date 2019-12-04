@@ -78,6 +78,8 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
   * These dimensions are expressed as “gridDim.x”, “gridDim.y” and “gridDim.z”. The term D gridDim ile corresponds to the term “blocksPerGrid..
 
+![CUDA-Architecture](https://user-images.githubusercontent.com/48255690/70164172-c5291000-16d1-11ea-8560-fa40ba106296.png)
+
 
 
 
