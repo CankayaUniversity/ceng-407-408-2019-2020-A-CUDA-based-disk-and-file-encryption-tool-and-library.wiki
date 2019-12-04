@@ -43,9 +43,40 @@ The pieces of code running on the CPU are different from the pieces of code runn
 
 “Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called “kernel ür are executed on the GPU.
 
+### 2.1.2 CUDA Programming Architecture
+
+Kernel
+
+The part of a code developed in CUDA that will run on the GPU side is called ernel kernel..
+
+A kernel copy is created for each element of the GPU, data set. These kernel copies are called “threads..
+
+The kernel code is called by the Host and executed on the Device. The kernel code is characterized by “global..
+
+Each thread has its own ID in the block. These indices; “ThreadIdx.x”, “threadIdx.y” and “threadIdx.z”.
+
+Thread
+
+Thread is the smallest programming thread in CUDA architecture. In blocks, they can be 1B, 2D or 3D.
+
+They run the same piece of code simultaneously.
+
+The threads are arranged in blocks and grouped. Threads in different Blocks do not work together.
 
 
+Block 
 
+Block structure consists of parallel threads. They are unique in the grid. They can be 1B, 2D or 3D within the grid.
+
+They are arranged in groups and grouped. Each Block has its own index in the Grid. These indices are “blockIdx.x”, “blockIdx.y” and “blockIdx.z”.
+
+  They are dimensioned according to the number of rows and columns they contain and are expressed in terms of D blockDim.x ”,“ blockDim.y ”,“ blockDim.z..
+
+Grid
+
+Grid is a structure that blocks come together. Each Kernel call creates a Grid. In other words, a Grid is created for each copy of the code piece that is executed in parallel with the kernel call.
+
+These dimensions are expressed as “gridDim.x”, “gridDim.y” and “gridDim.z”. The term D gridDim ile corresponds to the term “blocksPerGrid..
 
 
 
