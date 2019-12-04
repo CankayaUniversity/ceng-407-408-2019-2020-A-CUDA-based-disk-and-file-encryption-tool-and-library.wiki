@@ -101,12 +101,12 @@ The security of symmetric cryptosystems is based on how difficult it is to estim
 Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded.
 
 
-### 3 CONCLUSION
+## **3) CONCLUSION**
 In the literature review above, we have tried to explain our project by using many articles. Cuda ...
 It describes what Encryption is and what it is used for. Details and visuals about symmetric encryption are given.
 
 
-### 4 REFERENCES
+## **4) References**
 [1] https://www.tutorialspoint.com/cryptography/index.htm
 
 [2] https://www.tutorialspoint.com/internet_technologies/data_encryption.htm
