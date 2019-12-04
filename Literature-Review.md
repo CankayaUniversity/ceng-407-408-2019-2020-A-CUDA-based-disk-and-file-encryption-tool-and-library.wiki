@@ -82,12 +82,12 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 
 
-## **2.2) ENCRYPTION**
+## **2.2) Encryption**
 Encryption is an encryption process to prevent data from being read by people and other computers and to prevent the original content from being accessed.
 
 Each Encrypt operation is performed according to a specific algorithm and the encrypted data can be made readable with a simple solver. Encrypting data appears to be pointless until decrypted and is nonfunctional.
 
-### 2.2.1) SYMMETRIC ENCRYPTION
+### 2.2.1) Symmetic Encyption
 Symmetric encryption is an encryption scheme in which the same key is used to both encrypt and decrypt messages. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric key algorithms are widely applied to improve data security in various computer systems.
 
 Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
@@ -101,7 +101,7 @@ The security of symmetric cryptosystems is based on how difficult it is to estim
 Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded.
 
 
-## **3) CONCLUSION**
+## **3) Conclusion**
 In the literature review above, we have tried to explain our project by using many articles. Cuda ...
 It describes what Encryption is and what it is used for. Details and visuals about symmetric encryption are given.
 
