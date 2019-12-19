@@ -19,8 +19,14 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 ### **1.2 Scope**
 Proje katmanları ve her katmanda kullanılan teknolojiler, neden kullanıldığı
 ### **1.3 Glossary**
-CUDA- Compute Unified Device Architecture
-AES- Advanced Encryption Standard(Encryption algorithm)
+
+* CUDA- Compute Unified Device Architecture
+* AES- Advanced Encryption Standard(Encryption algorithm)
+* ENC-Encryption
+* DEC- Decrption
+* CPU- Central Processing Unit
+* GPU- Graphics Processing Unit
+
 
 ### **1.4 Overview of Document**
 Dokuman hiyerarşisi verilecek
@@ -34,17 +40,13 @@ Tasarım altyapısı, katmanlar, konuştuğumuz n blok işlemi yapan cache yapı
 
 
 #### **2.1.1 Enc/Dec engine layer design - Diagram**
-Encrypted cache is a mechanism for storing sensitive data on the client-side.
-Encrypted cache is implemented by using HTML5 web storage technology, which allows data to be saved locally and retrieved on subsequent application use or restart.
-The data is encrypted by a combination of a user-provided key and a server-retrieved randomly generated token, which makes it more secure.
-Data is stored in key-value pairs.
-Encrypted cache is like a security deposit box: it remains open until you close it, so it is important to remember to close the cache when you are finished working with it.
+![enc-decdiagram](https://user-images.githubusercontent.com/48526166/71136461-fe0ace00-2215-11ea-952d-873115f74ca2.png)
 
 
 #### **2.1.2  Cuda layer design - Diagram**
 Cuda tarafındaki şifreleme ve diagramları
 
-#### **2.1.3  Şifreleme katmanı - Diagram**
+#### **2.1.3  Encryption Layer**
 
 * AES is an iterative rather than Feistel cipher. It is based on ‘substitution–permutation network’. It comprises of a series of linked operations, some of which involve replacing inputs by specific outputs (substitutions) and others involve shuffling bits around (permutations).
 
@@ -52,14 +54,15 @@ Cuda tarafındaki şifreleme ve diagramları
 
 * Unlike DES, the number of rounds in AES is variable and depends on the length of the key. AES uses 10 rounds for 128-bit keys, 12 rounds for 192-bit keys and 14 rounds for 256-bit keys. Each of these rounds uses a different 128-bit round key, which is calculated from the original AES key.
 
-image gelcek
+![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
 
 ### **2.2 Architecture Design** 
-Sistemin bir bütün olarak anlatılması
+
+The purpose of the system is file encryption. In doing so, we plan to encrypt files of 512, 1024, or 2048 bits using the AES encryption algorithm, which is known to be the most commonly used symmetric and block encryption. Using CUDA as an add-on for NVIDIA's C programming language for GPU / CPU, we increase the speed of file encryption and reduce the cost. If the files are small in size, we benefit from the CPU and the GPU if they are large. Using fopen (), files are initialized first. Files are saved to cache after they are encrypted.
+To read files, read block takes blocks from the cache. The files here are encrypted so we can perform decryption and access them. To write files, the write block takes blocks from the cache. The Decryption process is applied, and then the persist block updates the file.
 
 ### **2.3 Activity Diagram** 
-Kütüphane tarafında, bir programın kütüphaneyi initialize etmesi, cache tarafı oluşan durumlar vs activity diagram olarak detaylandırılacak
-
+![activitydiagramsas](https://user-images.githubusercontent.com/48526166/71136566-4fb35880-2216-11ea-88e1-9652b8a73ec8.png)
 ## 3. USE CASE REALIZATIONS
 Örnek dokumandakine benzer bir diagram çizelim
 
