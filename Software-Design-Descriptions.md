@@ -14,7 +14,9 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 
 * If you use encryption, your adversary needs both your device and your password to unscramble the encrypted data. Therefore, it's safest to encrypt all of your data, not just a few folders. Most smartphones and computers offer complete, full-disk encryption as an option.
 
-* Bununla birlikte, dosyaları gerçek zamanlı enc/dec hesaplama işlem maliyetlerinin GPU ile azaltılması 
+* While encrypt and decrypt operations are performed on small files, CPU power may be insufficient for larger files, while processing power may be insufficient in terms of speed. Therefore, the GPU can be used to speed up this processing time.
+
+* CUDA technology allows parallel programming because the CPU is suitable for parallel programming due to its architecture. This parallelism allows us to perform many operations at the same time and gives us great speeds when encrypt and decrypt large files. 
 
 ### **1.2 Scope**
 Proje katmanları ve her katmanda kullanılan teknolojiler, neden kullanıldığı
