@@ -13,7 +13,14 @@ The files on the computer system are kept in plain form, and third parties who a
 
 * Doğa Üçüncü -> c1411063@student.cankaya.edu.tr
 
+
+## **III.** **Advisor:**
+* Dr. Öğr. Üyesi Hüseyin Temuçin -> htemucin@cankaya.edu.tr
+
+
 ## **III.** **Course Information:**
 * Unıversity: Cankaya University
 * Semester: 2019-2020 Fall
 * Course: Ceng 407-Senior Projects 
+
+
