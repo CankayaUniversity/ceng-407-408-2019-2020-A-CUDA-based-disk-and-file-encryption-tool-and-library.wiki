@@ -43,7 +43,7 @@ Tasarım altyapısı, katmanlar, konuştuğumuz n blok işlemi yapan cache yapı
 ### 2.1.2 Cuda layer design - Diagram ****************
 Cuda tarafındaki şifreleme ve diagramları
 
-### 2.1.3 Encryption Layer - Diagram 
+### 2.1.3 Encryption Layer
 AES is an iterative rather than Feistel cipher. It is based on ‘substitution–permutation network’. It comprises of a series of linked operations, some of which involve replacing inputs by specific outputs (substitutions) and others involve shuffling bits around (permutations).
 
 Interestingly, AES performs all its computations on bytes rather than bits. Hence, AES treats the 128 bits of a plaintext block as 16 bytes. These 16 bytes are arranged in four columns and four rows for processing as a matrix −
