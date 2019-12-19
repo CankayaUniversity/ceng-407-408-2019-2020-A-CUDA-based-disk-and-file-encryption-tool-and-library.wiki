@@ -66,7 +66,10 @@ To read files, read block takes blocks from the cache. The files here are encryp
 ### **2.3 Activity Diagram** 
 ![activitydiagramsas](https://user-images.githubusercontent.com/48526166/71136566-4fb35880-2216-11ea-88e1-9652b8a73ec8.png)
 ## 3. USE CASE REALIZATIONS
-Örnek dokumandakine benzer bir diagram çizelim
+![USEcasedgrmread](https://user-images.githubusercontent.com/48526166/71168583-215e6900-2268-11ea-9f7e-90a5d13126d7.png)
+
+![USecasedgrmwrt](https://user-images.githubusercontent.com/48526166/71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b.png)
+
 
 ### **3.1 Brief Description of Figure**
 Figure brief description
