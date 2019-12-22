@@ -40,10 +40,8 @@ With this library, there will be encryption and decryption on file. The other fu
 
 ## 2.7 Use Case Diagram
 
-![](71168583-215e6900-2268-11ea-9f7e-90a5d13126d7)
-
-![](71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b)
-
+![](71168583-215e6900-2268-11ea-9f7e-90a5d13126d7.png)
+![](71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b.png)
 # 3.Specification of Requirements
 
 ## 3.1 External Interface Requirements
