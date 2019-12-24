@@ -6,7 +6,7 @@
 * [1.4 Overview of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#14-Overview-of-Document)
 * ### [2.ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#2-ARCHITECTURE-DESIGN)
 * [2.1 Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#21-design-approach)
-* [2.1.1 Encyption/Decryption Engine Layer Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#211-Encyption/Decryption-Engine-Layer-Design)
+* [2.1.1 Encryption/Decryption Engine Layer Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#211-Encryption-/-Decryption-Engine-Layer-Design)
 
 ## **1.INTRODUCTION**
 Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
@@ -51,7 +51,7 @@ Dokuman hiyerarşisi verilecek
 Tasarım altyapısı, katmanlar, konuştuğumuz n blok işlemi yapan cache yapısı, varsa diğer optimizasyon yaklaşımları 
 
 
-#### **2.1.1 Encyption/Decryption Engine Layer Design**
+#### **2.1.1 Encryption/Decryption Engine Layer Design**
 ![enc-decdiagram](https://user-images.githubusercontent.com/48526166/71136461-fe0ace00-2215-11ea-952d-873115f74ca2.png)
 
 
