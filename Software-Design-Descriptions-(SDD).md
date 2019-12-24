@@ -49,9 +49,11 @@ With this library people can encrypt their files. Because we use CUDA for GPU’
 
 
 ### **1.4 Overview of Document**
-Dokuman hiyerarşisi verilecek
+More detailed information of the rest of the content is clarified in the below sections. Section 2.1. is the "Design Approach" which contains information about the development methodology of the project. 
 
+Section 2.2 contains information about which technologies and which encryption algorithms our project will have and how to use them.
 
+Section 2.3 contains the activity diagram of the project that represents the workflows of activities and actions.
 
 
 ## 2. ARCHITECTURE DESIGN
