@@ -1,10 +1,4 @@
-## **Table of Contents:**
 
-* [1.INTRODUCTION](#INTRODUCTION "Goto 1.INTRODUCTION")
-* [Feature List](#Feature-List "Goto Feature List")
-* [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
-* [UI Sketches](#UI-Sketches "Goto UI Sketches")
-* [UML Class Diagram](#UML-Class-Diagram "Goto UML Cla
 
 ## **1.INTRODUCTION**
 Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
