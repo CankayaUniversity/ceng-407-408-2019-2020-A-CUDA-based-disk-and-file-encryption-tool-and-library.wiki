@@ -56,7 +56,22 @@ Dokuman hiyerarşisi verilecek
 
 ## 2. ARCHITECTURE DESIGN
 ### **2.1 Design Approach**
-Tasarım altyapısı, katmanlar, konuştuğumuz n blok işlemi yapan cache yapısı, varsa diğer optimizasyon yaklaşımları 
+This figure allows us to illustrate the overall life cycle of the system.
+
+Cache is the memory page, area of the operating system.
+Normally all data is encrypted in the file, we decrypt it and put it in the cache.
+Every request to the system comes to the cache layer first.
+Read requests from the cache layer must first look at the cache. 
+If the requested read request is found in the cache, the request is answered through the request.
+If it cannot be found, the blocks containing the beginning and end of it are retrieved from decrypt.
+For example, we will read the byte array in block 2. At the beginning and end of block 2, if 4 blocks are grouped, we send them to the GPU, and then decrypt and cache them.
+We need to balance the cache while doing these operations, so we need to inflate the cache. Because at the end of all these files will not be in the cache.
+The search is constantly cycling through the cachet, so read operations proceed from top to bottom in a linear manner.
+
+Persist's task is to send a request for writing, look at the cache layer, encrypt the 4-block blocks, open a temporary temp file, and make changes to the temp file.
+The read will be provided from the main file as the user makes the changes.
+When the last operations are finished, it will take what the user reads and encrypt the temp file and write the blocks asynchronously at run time.
+Thus, the user will be able to encrypt all of the related things again because of a page he has changed, but they will continue asynchronously while the user is running.
 
 
 #### **2.1.1 Encryption/Decryption Engine Layer Design**
