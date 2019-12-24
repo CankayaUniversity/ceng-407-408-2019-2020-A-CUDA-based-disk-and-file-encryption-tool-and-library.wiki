@@ -49,10 +49,7 @@ Tasarım altyapısı, katmanlar, konuştuğumuz n blok işlemi yapan cache yapı
 ![enc-decdiagram](https://user-images.githubusercontent.com/48526166/71136461-fe0ace00-2215-11ea-952d-873115f74ca2.png)
 
 
-#### **2.1.2  Cuda layer design - Diagram**
-Cuda tarafındaki şifreleme ve diagramları
-
-#### **2.1.3  Encryption Layer**
+#### **2.1.2  Encryption Layer**
 
 * AES is an iterative rather than Feistel cipher. It is based on ‘substitution–permutation network’. It comprises of a series of linked operations, some of which involve replacing inputs by specific outputs (substitutions) and others involve shuffling bits around (permutations).
 
@@ -74,10 +71,6 @@ To read files, read block takes blocks from the cache. The files here are encryp
 
 ![USecasedgrmwrt](https://user-images.githubusercontent.com/48526166/71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b.png)
 
-
-### **3.1 Brief Description of Figure**
-Figure brief description
-
-## 4. REFERENCES
+## 3. REFERENCES
 
 
