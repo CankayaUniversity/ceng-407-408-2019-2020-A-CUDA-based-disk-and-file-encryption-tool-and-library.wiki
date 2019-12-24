@@ -51,7 +51,7 @@ Dokuman hiyerarşisi verilecek
 Tasarım altyapısı, katmanlar, konuştuğumuz n blok işlemi yapan cache yapısı, varsa diğer optimizasyon yaklaşımları 
 
 
-#### **2.1.1 Encyption/Decryption Engine Layer Design
+#### **2.1.1 Encyption/Decryption Engine Layer Design**
 ![enc-decdiagram](https://user-images.githubusercontent.com/48526166/71136461-fe0ace00-2215-11ea-952d-873115f74ca2.png)
 
 
