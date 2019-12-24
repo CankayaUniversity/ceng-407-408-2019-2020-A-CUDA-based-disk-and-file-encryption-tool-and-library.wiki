@@ -1,6 +1,6 @@
 ## **Table of Contents:**
 
-* [1.INTRODUCTION](#1.INTRODUCTION "Goto 1.INTRODUCTION")
+* [1.INTRODUCTION](#INTRODUCTION "Goto 1.INTRODUCTION")
 * [Feature List](#Feature-List "Goto Feature List")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
