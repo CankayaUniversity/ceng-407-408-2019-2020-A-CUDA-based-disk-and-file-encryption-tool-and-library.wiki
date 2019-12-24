@@ -1,5 +1,12 @@
+## **Table of Contents:**
 
-## **1. INTRODUCTION**
+* [1.INTRODUCTION](#1.INTRODUCTION "Goto 1.INTRODUCTION")
+* [Feature List](#Feature-List "Goto Feature List")
+* [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
+* [UI Sketches](#UI-Sketches "Goto UI Sketches")
+* [UML Class Diagram](#UML-Class-Diagram "Goto UML Cla
+
+## **1.INTRODUCTION**
 Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
 
 CUDA is a parallel computing platform and programming model that makes using a GPU for general purpose computing simple and elegant. The developer still programs in the familiar C, C++, Fortran, or an ever expanding list of supported languages, and incorporates extensions of these languages in the form of a few basic keywords.
