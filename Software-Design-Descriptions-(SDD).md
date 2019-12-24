@@ -37,7 +37,7 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 * CUDA technology allows parallel programming because the CPU is suitable for parallel programming due to its architecture. This parallelism allows us to perform many operations at the same time and gives us great speeds when encrypt and decrypt large files. 
 
 ### **1.2 Scope**
-Proje katmanları ve her katmanda kullanılan teknolojiler, neden kullanıldığı
+With this library people can encrypt their files. Because we use CUDA for GPU’s CPU. And it work faster than pc’s cpu. And this library compatible with C/C++. We will use symmetric encryption. And use AES algorithm for encryption. AES (Advanced Encryption Standard) is a standard for encryption of electronic data. AES, adopted by the US government, is also used internationally encryption (crypto) standard. It replaces DES (Data Encryption Standard). The encryption algorithm defined by AES is a symmetric-key algorithm in which the keys used for both encryption and decryption are related. The encryption and decryption keys for AES are the same.
 ### **1.3 Glossary**
 
 * CUDA- Compute Unified Device Architecture
