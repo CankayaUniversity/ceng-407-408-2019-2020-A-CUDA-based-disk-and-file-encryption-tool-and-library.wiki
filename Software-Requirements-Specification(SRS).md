@@ -18,27 +18,26 @@ The SRS document will include performance and interface requirements, operations
 ## 2.1 Product Perspective
 This product will be tool and library. Users can use this for encrypt their files and disks. And this system work with CUDA because this system use GPU’s CPU.
 
-## 2.2 Memory Constrains
 
-## 2.3 Operations
+
+## 2.2 Operations
 
 After importing our library into the program, we will open the file with the fopen () function and convert the text into encrypted text with AES encryption. We can do this in 256, 512 or 1024 blocks. We will determine the efficiency of the encryption process in a direct proportion. We're thinking of assigning the blocks to be encrypted as the key of the next block during the encryption process. The encrypted file can be decrypted at any time with the help of these keys.
 
 Our library encrypt a file which you want.When user add this library, the system encrypts the file with CUDA using symmetric encryption using CPU of the GPU. Users have a key for encrypt and decrypt. User select file for encryption. Then with our library system encrypt this file automatically. When user want decrypt this file users need their symmetric key. Otherwise users can not access their file. We use AES algorithm for symmetric encryption.  And then transfer to otherside, then decrypts on the otherside.
 
-## 2.4 System Adaptation Requirements
+## 2.3 System Adaptation Requirements
 
 We decided to use the GPU because we could not get the desired efficiency due to the CPU's lack of cores in this project, where we will make encryption using the library. We will develop our library using the Multiple Instruction Multiple Data (MIMD) structure of the GPU. We will use linux systems as operating system.
 This system is a C/C++  library and this library needs to be called from users for encryption. In future works there might be phyton support this library. We adapt our symmetric encryption system to c/c++ language in first.
 
-## 2.5 Product Functions
+## 2.4 Product Functions
 
 In this project, we can split the file to be encrypted into 256, 512 or 1024 blocks and perform the encryption process gradually. We will decide the number of blocks to be directly proportional to the efficiency we will receive in encryption operations. During the encryption process, the blocks to be encrypted can be the key of the next block, or we can focus on different scenarios.
 With this library, there will be encryption and decryption on file. The other function of this library is in system “a”  it’s encrypted and then in system b it is decrypted. At first system “a" encrypt their file and system “a” has key for encryption. Then in system “b” has a key for decryption. Without this key system “b” can not decrypt this file. These keys can be128,192 or 256-bit long. User try to decrypt file. If user type incorrect this key, system will lock this file for security in our system. This work with symmetric encryption. We use AES algorithm, because nowadays this algorithm is more safe than other algorithms.  In system “a” and system “b” there are keys. This symmetric encryption works compatible with CUDA.
 
-## 2.6 User Characteristics
 
-## 2.7 Use Case Diagram
+## 2.5 Use Case Diagram
 ![71168583-215e6900-2268-11ea-9f7e-90a5d13126d7](https://user-images.githubusercontent.com/48567869/71327773-b0e07200-251d-11ea-8fe7-7b54d6428921.png)
 ![71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b](https://user-images.githubusercontent.com/48567869/71327796-0583ed00-251e-11ea-85d0-2ed28b93b4e7.png)
 
