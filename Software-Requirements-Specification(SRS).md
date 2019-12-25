@@ -49,6 +49,7 @@ With this library, there will be encryption and decryption on file. The other fu
 
 fopen- With this, file opens. But first it needs key for open.
 fwrite- User can encrypt their files with this.
+fread-With this, file can be read
 
 ### 3.1.2 Hardware Interfaces
 
