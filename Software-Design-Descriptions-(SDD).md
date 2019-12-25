@@ -103,6 +103,8 @@ To read files, read block takes blocks from the cache. The files here are encryp
 ![USecasedgrmwrt](https://user-images.githubusercontent.com/48526166/71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b.png)
 
 ## 4. REFERENCES
-1 https://www.oksbdc.org/why-is-technology-important-in-business/
- 2 https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/
-[3]https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm
+[[1]](https://www.oksbdc.org/why-is-technology-important-in-business/) https://www.oksbdc.org/why-is-technology-important-in-business/
+
+[[2]](https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/) https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/
+
+[[3]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm) https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm
