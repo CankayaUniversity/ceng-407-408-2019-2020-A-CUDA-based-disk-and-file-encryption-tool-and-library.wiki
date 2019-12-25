@@ -7,8 +7,7 @@ Nowadays, many files are shared on the internet. They must be protected and not 
 
 CUDA is a parallel computing platform and a programming model that makes GPU usage for general purpose computing simple and neat. The developers still work on C, C++, Fortran, and expand the list of supported languages. Moreover, they incorporate extensions of these languages in the form of a few basic keywords.
 
-To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today.
-
+To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today. Because symmetric encryption is hard to break it. But for users it is easy to use. And we use AES algorithm. AES algorithm is one of most using algorithm of symmetric encryption. Because it is more safe than other algorithms.
 
 ## **2) Project Related Sections**
 Our work in our project is divided into two important sections. One is Cuda and the other is Encryption.
