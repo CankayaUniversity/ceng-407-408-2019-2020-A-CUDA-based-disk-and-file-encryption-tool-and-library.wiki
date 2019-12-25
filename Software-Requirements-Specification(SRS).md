@@ -71,8 +71,7 @@ Since we will use the AES algorithm on the encryption side, it will be more secu
 
 ### 3.2.3 Adaptability
 
-Our library will be compile and execute on any linux operating system. If compiled and executed using CUDA, the yield will be higher. The reason for this is the efficiency to be obtained by running through the GPU.
-We plan to adapt this library C/C++ in first. But then we can adapt other languages like java, phyton.
+Our library will be compiled and executed on any linux operating system. Since the algorithm we will use for encryption will be specific to CUDA, we will need a GPU with CUDA support. If the GPU is not supported by CUDA, the algorithm will be executed through the CPU and the desired efficiency will not be achieved. We also plan to create this algorithm and library using C / C ++ programming languages. But then we can adapt other languages like java, phyton.
 
 ### 3.2.4 Safety Requirements
 
