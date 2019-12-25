@@ -67,7 +67,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * Block 
 
-  * "Block" structure consists of parallel threads. They are unique in the "grid". They can be 1B, 2B or 3B within the grid.
+  * "Block" structure consists of parallel threads. They are unique in the "grid". They can be 1D, 2D or 3D within the grid.
 
   * The blocks are arranged in grid and grouped.. Each Block has its own index in the Grid. These indices are "blockIdx.x", "blockIdx.y" and "blockIdx.z".
 
