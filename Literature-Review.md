@@ -41,7 +41,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * The pieces of code running on the CPU are different from the pieces of code running on the GPU.
 
-* “Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called "kernel" are executed on the GPU.
+* The "Host" can be considered a CPU. The "Device" can be considered a GPU. Serial codes are executed on the CPU. Parallel pieces of code called "kernel" are executed on the GPU.
 
 ### 2.1.2) CUDA Programming Architecture
 
