@@ -35,7 +35,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * Applications developed in CUDA architecture do not only work on the GPU. First, it must be copied to the memory on the graphics card via the main memory controlled by the CPU.
 
-* The data in the GPU memory is executed by the CUDA threads and the calculation is completed in parallel and then sent back to the main memory to finish the process.
+* The data in the GPU memory is executed by the CUDA threads and the calculation is completed in parallel. Then sent back to the main memory to finish the process.
 
 ![cuda flow](https://user-images.githubusercontent.com/48255690/70159238-a6bf1680-16c9-11ea-8eba-0652aa458fe4.jpg)
 
