@@ -5,7 +5,7 @@ The files on the computer system are kept in plain form, and third parties who a
 ## **1) Introduction**
 Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
 
-[1] CUDA is a parallel computing platform and programming model that makes using a GPU for general purpose computing simple and elegant. The developer still programs in the familiar C, C++, Fortran, or an ever expanding list of supported languages, and incorporates extensions of these languages in the form of a few basic keywords.
+[1] CUDA is a parallel computing platform and a programming model that makes GPU usage for general purpose computing simple and neat. The developers still work on C, C++, Fortran, and expand the list of supported languages. Moreover, they incorporate extensions of these languages in the form of a few basic keywords.
 
 To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today.
 
@@ -85,11 +85,11 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 
 ## **2.2) Encryption**
-Encryption is an encryption process to prevent data from being read by people and other computers and to prevent the original content from being accessed.
+Encryption is a process to prevent data from being read by people and other computers and to prevent the original content from being accessed.
 
-Each Encrypt operation is performed according to a specific algorithm and the encrypted data can be made readable with a simple solver. Encrypting data appears to be pointless until decrypted and is nonfunctional.
+Each Encrypt operation is performed according to a specific algorithm and the encrypted data can be made readable with a simple solver. Encrypting data appears to be pointless until decrypted and it is nonfunctional.
 
-### 2.2.1) Symmetic Encyption
+### 2.2.1) Symmetric Encryption
 Symmetric encryption is an encryption scheme in which the same key is used to both encrypt and decrypt messages. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric key algorithms are widely applied to improve data security in various computer systems.
 
 Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
