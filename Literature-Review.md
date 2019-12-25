@@ -49,21 +49,21 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * Kernel
 
-  * The part of a code developed in CUDA that will run on the GPU side is called ernel kernel..
+  * The part of a code developed in CUDA that will run on the GPU side is called "kernel".
 
-  * A kernel copy is created for each element of the GPU, data set. These kernel copies are called “threads..
+  * Gpu creates a kernel copy for each element of the dataset and is called a "thread".
 
-  * The kernel code is called by the Host and executed on the Device. The kernel code is characterized by “global..
-
-  * Each thread has its own ID in the block. These indices; “ThreadIdx.x”, “threadIdx.y” and “threadIdx.z”.
+  * The kernel code is invoked by the Host and executed on the Device. Kernel code is considered "global".
 
 * Thread
 
-  * Thread is the smallest programming thread in CUDA architecture. In blocks, they can be 1B, 2D or 3D.
+  * Thread is the smallest thing in CUDA architecture. In blocks, they can be 1B, 2B or 3B.
 
   * They run the same piece of code simultaneously.
 
   * The threads are arranged in blocks and grouped. Threads in different Blocks do not work together.
+
+  * Each thread has its own ID in the block. These indices; “threadIdx.x”, “threadIdx.y” and “threadIdx.z”.
 
 
 * Block 
