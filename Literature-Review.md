@@ -5,7 +5,7 @@ The files on the computer system are kept in plain form, and third parties who a
 ## **1) Introduction**
 Nowadays, many files are shared on the internet. They must be protected and not in the hands of third parties. Our project aims to protect the data by encrypting large-scale files. Because our files are large, we use Cuda to achieve our goal faster.
 
-[1] CUDA is a parallel computing platform and a programming model that makes GPU usage for general purpose computing simple and neat. The developers still work on C, C++, Fortran, and expand the list of supported languages. Moreover, they incorporate extensions of these languages in the form of a few basic keywords.
+CUDA is a parallel computing platform and a programming model that makes GPU usage for general purpose computing simple and neat. The developers still work on C, C++, Fortran, and expand the list of supported languages. Moreover, they incorporate extensions of these languages in the form of a few basic keywords.
 
 To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today.
 
@@ -47,7 +47,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 ### 2.1.2) CUDA Programming Architecture
 
-* Kernel
+* Kernel 
 
   * The part of a code developed in CUDA that will run on the GPU side is called "kernel".
 
@@ -78,7 +78,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
   * Grid is a structure that "blocks" come together. Each "kernel" call creates a "grid".
  
-  * Grid dimensions can be expressed as "gridDim.x", "gridDim.y" and "gridDim.z.".
+  * Grid dimensions can be expressed as "gridDim.x", "gridDim.y" and "gridDim.z.". [1]
 
 ![CUDA-Architecture](https://user-images.githubusercontent.com/48255690/70164172-c5291000-16d1-11ea-8560-fa40ba106296.png)
 
@@ -111,7 +111,7 @@ It describes what Encryption is and what it is used for. Details and visuals abo
 
 
 ## **4) References**
-[1] 
+[1] https://nezihesozen.github.io/mydoc/cuda2
 
 [2] https://www.binance.vision/security/what-is-symmetric-key-cryptography
 
