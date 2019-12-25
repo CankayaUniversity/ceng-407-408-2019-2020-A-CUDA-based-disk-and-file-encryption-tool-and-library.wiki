@@ -25,9 +25,9 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * It can run on Linux, Windows and Mac Osx platforms. 
 
-* Cuda can support programming languages such as C, C ++, Python.
+* CUDA can support programming languages such as C, C ++, Python.
 
-* The Cuda interface allows faster data readings than the GPU compared to the CPU.
+* The CUDA interface allows faster data readings than the GPU compared to the CPU.
 
 * GPU differs from CPU in that it has a Single Instruction Multiple Data (SIMD) architecture. 
 
