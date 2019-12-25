@@ -51,7 +51,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
   * The part of a code developed in CUDA that will run on the GPU side is called "kernel".
 
-  * Gpu creates a kernel copy for each element of the dataset and is called a "thread".
+  * GPU creates a kernel copy for each element of the dataset and is called a "thread".
 
   * The kernel code is invoked by the Host and executed on the Device. Kernel code is considered "global".
 
@@ -63,22 +63,22 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
   * The threads are arranged in blocks and grouped. Threads in different Blocks do not work together.
 
-  * Each thread has its own ID in the block. These indices; “threadIdx.x”, “threadIdx.y” and “threadIdx.z”.
+  * Each thread has its own ID in the block. These indices; "threadIdx.x", "threadIdx.y" and "threadIdx.z".
 
 
 * Block 
 
   * "Block" structure consists of parallel threads. They are unique in the "grid". They can be 1B, 2B or 3B within the grid.
 
-  * The blocks are arranged in grid and grouped.. Each Block has its own index in the Grid. These indices are “blockIdx.x”, “blockIdx.y” and “blockIdx.z”.
+  * The blocks are arranged in grid and grouped.. Each Block has its own index in the Grid. These indices are "blockIdx.x", "blockIdx.y" and "blockIdx.z".
 
-  * They are dimensioned according to the number of rows and columns, such as “blockDim.x”, “blockDim.y” , “blockDim.z”. 
+  * They are dimensioned according to the number of rows and columns, such as "blockDim.x", "blockDim.y", "blockDim.z". 
 
 * Grid
 
   * Grid is a structure that "blocks" come together. Each "kernel" call creates a "grid".
  
-  * Grid dimensions can be expressed as “gridDim.x”, “gridDim.y” and “gridDim.z..
+  * Grid dimensions can be expressed as "gridDim.x", "gridDim.y" and "gridDim.z.".
 
 ![CUDA-Architecture](https://user-images.githubusercontent.com/48255690/70164172-c5291000-16d1-11ea-8560-fa40ba106296.png)
 
@@ -106,7 +106,7 @@ Symmetric encryption has advantages over itself. Encryption and decryption are q
 
 
 ## **3) Conclusion**
-In the literature review above, we have tried to explain our project by using many articles. Cuda ...
+In the literature review above, we have tried to explain our project by using many articles. We have seen the definition of Cuda, which GPUs it works, what kind of workflow it has, and what its architecture consists of.
 It describes what Encryption is and what it is used for. Details and visuals about symmetric encryption are given.
 
 
