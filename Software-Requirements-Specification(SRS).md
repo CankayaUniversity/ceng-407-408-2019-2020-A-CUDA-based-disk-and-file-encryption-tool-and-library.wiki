@@ -50,23 +50,11 @@ With this library, there will be encryption and decryption on file. The other fu
 
 ## 3.1 External Interface Requirements
 
-### 3.1.1 User Interfaces
-
-* fopen(): With this, file opens. But first it needs key for open.
-
-* fwrite(): User can encrypt their files with this.
-
-* fread(): With this, file can be read.
-
-### 3.1.2 Hardware Interfaces
-
-We use CUDA and GPU in our project. We use the SIMD (Single Instruction Multiple Data) structure provided by CUDA and GPU. We also compile and execute on the linux operating system.
-
-### 3.1.3 Software Interfaces
+### 3.1.1 Software Interfaces
 
 Any software can access to this system which use NVidia GPU. In first we will use it for c/c++. But then we adapt it for other languages. This library can be used in visual studio, DEV-C.
 
-### 3.1.4 Performance Requirements
+### 3.1.2 Performance Requirements
 
 Since we will run our project over GPU, the number of cores in the GPU will be important for us. The NVIDIA graphics card is critical, as we will also use the CUDA language. In NVIDIA graphics cards, the number of cores increases as the models increase. For these reasons, the NVIDIA graphics card models and the number of cores are important elements for our project.
 On encryption side we choose symmetric encryption and AES algorithm. Symmetric encryption is less likely to occur. And AES is algorithm of symmetric encryption. We choose AES algorithm, because this algorithm is one of safest algorithm in the world. But AES algorithm is slower than DES algorithm. Because AES works with higher bits.
