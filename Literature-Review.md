@@ -68,17 +68,17 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * Block 
 
-  * Block structure consists of parallel threads. They are unique in the grid. They can be 1B, 2D or 3D within the grid.
+  * "Block" structure consists of parallel threads. They are unique in the "grid". They can be 1B, 2B or 3B within the grid.
 
-  * They are arranged in groups and grouped. Each Block has its own index in the Grid. These indices are “blockIdx.x”, “blockIdx.y” and “blockIdx.z”.
+  * The blocks are arranged in grid and grouped.. Each Block has its own index in the Grid. These indices are “blockIdx.x”, “blockIdx.y” and “blockIdx.z”.
 
-  * They are dimensioned according to the number of rows and columns they contain and are expressed in terms of D blockDim.x ”,“ blockDim.y ”,“ blockDim.z..
+  * They are dimensioned according to the number of rows and columns, such as “blockDim.x”, “blockDim.y” , “blockDim.z”. 
 
 * Grid
 
-  * Grid is a structure that blocks come together. Each Kernel call creates a Grid. In other words, a Grid is created for each copy of the code piece that is executed in parallel with the kernel call.
-
-  * These dimensions are expressed as “gridDim.x”, “gridDim.y” and “gridDim.z”. The term D gridDim ile corresponds to the term “blocksPerGrid..
+  * Grid is a structure that "blocks" come together. Each "kernel" call creates a "grid".
+ 
+  * Grid dimensions can be expressed as “gridDim.x”, “gridDim.y” and “gridDim.z..
 
 ![CUDA-Architecture](https://user-images.githubusercontent.com/48255690/70164172-c5291000-16d1-11ea-8560-fa40ba106296.png)
 
