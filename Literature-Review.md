@@ -93,14 +93,14 @@ Each Encrypt operation is performed according to a specific algorithm and the en
 Symmetric encryption is an encryption scheme in which the same key is used to both encrypt and decrypt messages. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric key algorithms are widely applied to improve data security in various computer systems.
 
 Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
-
+[[2]](https://www.binance.vision/security/what-is-symmetric-key-cryptography)
 ![sadasdas](https://user-images.githubusercontent.com/48526166/70076391-ba0dab80-160f-11ea-9f84-2c0d4e84cef3.png)
 
 
 If the encryption scheme is strong enough, the only way for a person to read or access information in the ciphertext is to use the key to decrypt it. The decryption process consists essentially of converting the encrypted text back to plain text.
 
 The security of symmetric cryptosystems is based on how difficult it is to estimate the key corresponding to the system by applying brute force. For example, it takes billions of years to estimate a 128-bit key using ordinary computer hardware. The longer the password key, the harder it is to break it. 256-bit keys are generally considered very secure and theoretically resistant to brute force attacks by quantum computers.
-Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded.
+Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded.[[3]](https://www.garykessler.net/library/crypto.html)
 
 
 ## **3) Conclusion**
@@ -109,25 +109,12 @@ It describes what Encryption is and what it is used for. Details and visuals abo
 
 
 ## **4) References**
-[1] https://www.tutorialspoint.com/cryptography/index.htm
+[1] 
 
-[2] https://www.tutorialspoint.com/internet_technologies/data_encryption.htm
+[2] https://www.binance.vision/security/what-is-symmetric-key-cryptography
 
-[3] https://intellipaat.com/blog/tutorial/ethical-hacking-cyber-security-tutorial/encryption-techniques/
+[3] https://www.garykessler.net/library/crypto.html
 
-[4] https://tutorialsoverflow.com/how-to-make-a-file-encryption-and-decryption-tool/
-
-[5] https://gpgtools.tenderapp.com/kb/how-to/introduction-to-cryptography
-
-[6] https://towardsdatascience.com/encrypting-your-data-9eac85364cb
-
-[7] https://www.linux.com/tutorials/how-encrypt-files-within-file-manager/
-
-[8] https://lifehacker.com/a-beginners-guide-to-encryption-what-it-is-and-how-to-1508196946
-
-[9] https://www.goanywhere.com/blog/everything-you-need-to-know-about-pgp-encryption
-
-[10] https://docs.travis-ci.com/user/encrypting-files/
 
 
 
