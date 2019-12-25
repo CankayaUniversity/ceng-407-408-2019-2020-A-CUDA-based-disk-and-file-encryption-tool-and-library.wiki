@@ -26,9 +26,9 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 
 ### **1.1 Purpose**
 
-* Information and communication technologies are evolving and businesses are restructuring on the basis of new technology and they are trying to achieve more successful activities, services and products. There are also a number of problems associated with the fact that information is important to companies. These are the concerns about data security. A number of measures need to be taken to ensure that these concerns are eliminated. 
+* Information and communication technologies are evolving and businesses are restructuring on the basis of new technology and they are trying to achieve more successful activities, services and products. There are also a number of problems associated with the fact that information is important to companies. These are the concerns about data security. A number of measures need to be taken to ensure that these concerns are eliminated. [[1]](https://www.oksbdc.org/why-is-technology-important-in-business/)
 
-* Your data can be seized at the border, taken from you in the street, or burgled from your house and copied in seconds. Unfortunately, locking your device with passwords, PINs, or gestures may not protect your data if the device itself is seized. It’s relatively easy to bypass such locks because your data is stored in an easily-readable form within the device. An adversary would just need to access the storage directly in order to copy or examine your data without your password.
+* Your data can be seized at the border, taken from you in the street, or burgled from your house and copied in seconds. Unfortunately, locking your device with passwords, PINs, or gestures may not protect your data if the device itself is seized. It’s relatively easy to bypass such locks because your data is stored in an easily-readable form within the device. An adversary would just need to access the storage directly in order to copy or examine your data without your password.[[2]](https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/)
 
 * If you use encryption, your adversary needs both your device and your password to unscramble the encrypted data. Therefore, it's safest to encrypt all of your data, not just a few folders. Most smartphones and computers offer complete, full-disk encryption as an option.
 
@@ -86,7 +86,7 @@ Thus, the user will be able to encrypt all of the related things again because o
 
 * Interestingly, AES performs all its computations on bytes rather than bits. Hence, AES treats the 128 bits of a plaintext block as 16 bytes. These 16 bytes are arranged in four columns and four rows for processing as a matrix −
 
-* Unlike DES, the number of rounds in AES is variable and depends on the length of the key. AES uses 10 rounds for 128-bit keys, 12 rounds for 192-bit keys and 14 rounds for 256-bit keys. Each of these rounds uses a different 128-bit round key, which is calculated from the original AES key.
+* Unlike DES, the number of rounds in AES is variable and depends on the length of the key. AES uses 10 rounds for 128-bit keys, 12 rounds for 192-bit keys and 14 rounds for 256-bit keys. Each of these rounds uses a different 128-bit round key, which is calculated from the original AES key.[[2]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
 ![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
 
@@ -103,5 +103,6 @@ To read files, read block takes blocks from the cache. The files here are encryp
 ![USecasedgrmwrt](https://user-images.githubusercontent.com/48526166/71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b.png)
 
 ## 4. REFERENCES
-
-
+1 https://www.oksbdc.org/why-is-technology-important-in-business/
+ 2 https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/
+[3]https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm
