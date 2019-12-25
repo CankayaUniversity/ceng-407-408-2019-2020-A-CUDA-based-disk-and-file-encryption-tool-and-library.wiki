@@ -56,7 +56,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * Thread
 
-  * Thread is the smallest thing in CUDA architecture. In blocks, they can be 1B, 2B or 3B.
+  * Thread is the smallest thing in CUDA architecture. In blocks, they can be 1D, 2D or 3D.
 
   * They run the same piece of code simultaneously.
 
