@@ -19,17 +19,19 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * The main task of the Graphics Processing Unit (GPU) is to display the images generated on the computer. 
 
-* Over time, the Central Processing Unit (CPU) 's inadequate for the major computational problems encountered in the GPU' s hardware parallelism emerged the idea.
+* Due to the insufficient CPU computing problems, the parallel structure of the GPU has begun to be utilized.
 
-* CUDA (Compute Unified Device Architecture) is the parallel computing architecture that NVIDIA introduced in 2006 to take advantage of the hardware computing power of the GPU. 
+* CUDA is a parallel computing architecture introduced by NVIDIA in 2006 to take advantage of the computing power of the GPU.
 
 * It can run on Linux, Windows and Mac Osx platforms. 
 
-* FORTRAN is an API that supports languages such as C / C ++ and Python. Advantages over shared memory include shared memory usage, faster data readings from the GPU, and bit-level operation. 
+* Cuda can support programming languages such as C, C ++, Python.
+
+* The Cuda interface allows faster data readings than the GPU compared to the CPU.
 
 * GPU differs from CPU in that it has a Single Instruction Multiple Data (SIMD) architecture. 
 
-* While it performs CPU calculations in series, it performs GPU calculations in parallel as it is structurally parallel.
+* CPU calculations are performed in series. GPU calculations are performed in parallel.
 
 ### 2.1.1) CUDA Work Flow
 
