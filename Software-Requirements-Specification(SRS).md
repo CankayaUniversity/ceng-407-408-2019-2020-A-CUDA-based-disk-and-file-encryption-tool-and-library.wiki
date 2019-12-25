@@ -7,9 +7,14 @@ The files on the computer system are kept in plain form, and third parties who a
 
 With this library people can encrypt their files. Because we use CUDA for GPU’s CPU. And it work faster than pc’s cpu. And this library compatible with C/C++. We will use symmetric encryption. And use AES algorithm for encryption. AES (Advanced Encryption Standard) is a standard for encryption of electronic data. AES, adopted by the US government, is also used internationally encryption (crypto) standard. It replaces DES (Data Encryption Standard). The encryption algorithm defined by AES is a symmetric-key algorithm in which the keys used for both encryption and decryption are related. The encryption and decryption keys for AES are the same.
 
-## 1.3 Glossary
+## **1.3 Glossary**
 
-User- User can add library to their program.
+* CUDA- Compute Unified Device Architecture
+* AES- Advanced Encryption Standard(Encryption algorithm)
+* ENC-Encryption
+* DEC- Decrption
+* CPU- Central Processing Unit
+* GPU- Graphics Processing Unit
 
 # 2 Overall Description
 
@@ -47,13 +52,15 @@ With this library, there will be encryption and decryption on file. The other fu
 
 ### 3.1.1 User Interfaces
 
-fopen- With this, file opens. But first it needs key for open.
-fwrite- User can encrypt their files with this.
-fread-With this, file can be read
+* fopen(): With this, file opens. But first it needs key for open.
+
+* fwrite(): User can encrypt their files with this.
+
+* fread(): With this, file can be read.
 
 ### 3.1.2 Hardware Interfaces
 
-We use CUDA and GPU in our project. We use the MIMD (Multiple Instruction Multiple Data) structure provided by CUDA and GPU. We also compile and execute on the linux operating system.
+We use CUDA and GPU in our project. We use the SIMD (Single Instruction Multiple Data) structure provided by CUDA and GPU. We also compile and execute on the linux operating system.
 
 ### 3.1.3 Software Interfaces
 
