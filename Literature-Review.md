@@ -19,7 +19,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * The main task of the Graphics Processing Unit (GPU) is to display the images generated on the computer. 
 
-* Over time, the idea of utilizing the hardware parallelism of the GPU has arisen due to insufficient wedge in the major computing problems encountered by the Central Processing Unit (CPU). 
+* Over time, the Central Processing Unit (CPU) 's inadequate for the major computational problems encountered in the GPU' s hardware parallelism emerged the idea.
 
 * CUDA (Compute Unified Device Architecture) is the parallel computing architecture that NVIDIA introduced in 2006 to take advantage of the hardware computing power of the GPU. 
 
@@ -41,7 +41,7 @@ Our work in our project is divided into two important sections. One is Cuda and 
 
 * The pieces of code running on the CPU are different from the pieces of code running on the GPU.
 
-* “Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called “kernel ür are executed on the GPU.
+* “Host” should be considered as CPU and “Device GP should be considered as GPU. Serial codes are executed on the CPU. Parallel pieces of code called "kernel" are executed on the GPU.
 
 ### 2.1.2) CUDA Programming Architecture
 
