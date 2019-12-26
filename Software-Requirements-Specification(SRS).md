@@ -80,5 +80,5 @@ In our project user have key for encryption and decryption. User enter key for d
 
 # 4 References
 
-1 https://www.kaspersky.com/resource-center/definitions/brute-force-attack
+[1] https://www.kaspersky.com/resource-center/definitions/brute-force-attack
 
