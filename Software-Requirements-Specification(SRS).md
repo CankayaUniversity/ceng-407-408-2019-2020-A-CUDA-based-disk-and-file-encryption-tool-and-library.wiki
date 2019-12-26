@@ -76,6 +76,9 @@ Our library will be compiled and executed on any linux operating system. Since t
 ### 3.2.4 Safety Requirements
 
 This is encryption library. Most important thing is you must not loose your key and don’t give your key to other people. We will use one of most secure encryption algorithm. There are 2128 different keys in AES 128-bit encryption, and it takes a great deal of time and cost to decrypt it. Suppose that a person uses all the technologies currently available as hardware to decode a 128-bit password, it takes approximately 100 years to crack the password. It means at 256-bit it is very long time. 
-In our project user have key for encryption and decryption. User enter key for decryption the file. But then if user enter this key wrongly for 3 times file lock itself. After that users need another key like “Puc code” in phones. If user enter this key too, file will be deleted by system for safety. With this safety system, system will be protected from brute force. A brute force attack is an attempt to crack a password or username or find a hidden web page, or find the key used to encrypt a message, using a trial and error approach and hoping, eventually, to guess correctly.
+In our project user have key for encryption and decryption. User enter key for decryption the file. But then if user enter this key wrongly for 3 times file lock itself. After that users need another key like “Puc code” in phones. If user enter this key too, file will be deleted by system for safety. With this safety system, system will be protected from brute force. A brute force attack is an attempt to crack a password or username or find a hidden web page, or find the key used to encrypt a message, using a trial and error approach and hoping, eventually, to guess correctly[1].
 
+# 4 References
+
+1 https://www.kaspersky.com/resource-center/definitions/brute-force-attack
 
