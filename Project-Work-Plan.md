@@ -1,1 +1,1 @@
-![WorkplnYENİ](https://user-images.githubusercontent.com/48526166/72206672-c48a5300-34a1-11ea-8889-ad4e4fb64a76.png)
+![WorkPlanYENİİ](https://user-images.githubusercontent.com/48526166/72206762-b8eb5c00-34a2-11ea-93ba-57e8ae81c9f6.png)
