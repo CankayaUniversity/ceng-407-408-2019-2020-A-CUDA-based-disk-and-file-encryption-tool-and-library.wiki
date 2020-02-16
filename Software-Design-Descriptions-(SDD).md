@@ -28,9 +28,9 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 
 * Information and communication technologies are evolving and businesses are restructuring on the basis of new technology and they are trying to achieve more successful activities, services and products. There are also a number of problems associated with the fact that information is important to companies. These are the concerns about data security. A number of measures need to be taken to ensure that these concerns are eliminated. [[1]](https://www.oksbdc.org/why-is-technology-important-in-business/)
 
-* Your data can be seized at the border, taken from you in the street, or burgled from your house and copied in seconds. Unfortunately, locking your device with passwords, PINs, or gestures may not protect your data if the device itself is seized. It’s relatively easy to bypass such locks because your data is stored in an easily-readable form within the device. An adversary would just need to access the storage directly in order to copy or examine your data without your password.[[2]](https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/)
+* Your data can be accessed at the border, taken from you in the street or from your house and copied in seconds. Unfortunately, locking your device with passwords can not protect your data if the device itself is seized. Other people would just need to access the storage directly in order to copy your data without your password[[2]](https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/)
 
-* If you use encryption, your adversary needs both your device and your password to unscramble the encrypted data. Therefore, it's safest to encrypt all of your data, not just a few folders. Most smartphones and computers offer complete, full-disk encryption as an option.
+* If you use encryption for your data, other people need both your device and your password to unscramble the encrypted data. This way, it's safest to encrypt all of your data, not just a few data. For this, smartphones and computers provide complete full-disk encryption.
 
 * While encrypt and decrypt operations are performed on small files, CPU power may be insufficient for larger files, while processing power may be insufficient in terms of speed. Therefore, the GPU can be used to speed up this processing time.
 
@@ -82,11 +82,11 @@ Thus, the user will be able to encrypt all of the related things again because o
 
 #### **2.1.2  Encryption Layer**
 
-* AES is an iterative rather than Feistel cipher. It is based on ‘substitution–permutation network’. It comprises of a series of linked operations, some of which involve replacing inputs by specific outputs (substitutions) and others involve shuffling bits around (permutations).
+* AES is a symmetric encryption algorithm, that is, the same key is used for both encryption and decryption. The input and output matrices for AES must always be 128 bits, but the key length can be 128, 192 or 256 bits.
 
-* Interestingly, AES performs all its computations on bytes rather than bits. Hence, AES treats the 128 bits of a plaintext block as 16 bytes. These 16 bytes are arranged in four columns and four rows for processing as a matrix −
+* The matrix consists of 4 rows, 4 columns, 16 divisions. Each partition occupies 8 bits of space, as there are 16 partitions corresponding to a total of 128 bits of data. Necessary actions are taken on them by thinking as messages and key status matrices to be encrypted.
 
-* Unlike DES, the number of rounds in AES is variable and depends on the length of the key. AES uses 10 rounds for 128-bit keys, 12 rounds for 192-bit keys and 14 rounds for 256-bit keys. Each of these rounds uses a different 128-bit round key, which is calculated from the original AES key.[[2]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
+* The AES algorithm can be considered as repetition of steps such as Add round Key, Substitute bytes, Shift rows, and Mix columns. The encrypted message is reached after 10 rounds for 128 bit AES encryption, 12 for 192 bit and 14 rounds for 256.[[3]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
 ![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
 
