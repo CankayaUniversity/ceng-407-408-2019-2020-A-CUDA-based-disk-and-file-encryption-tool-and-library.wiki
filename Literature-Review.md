@@ -91,17 +91,14 @@ Encryption is a process to prevent data from being read by people and other comp
 Each Encrypt operation is performed according to a specific algorithm and the encrypted data can be made readable with a simple solver. Encrypting data appears to be pointless until decrypted and it is nonfunctional.
 
 ### 2.2.1) Symmetric Encryption
-Symmetric encryption is an encryption scheme in which the same key is used to both encrypt and decrypt messages. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric key algorithms are widely applied to improve data security in various computer systems.
-
-Symmetric encryption schemes are based on a single key shared by two or more users. The same key is used to encrypt and decrypt plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
+Symmetric encryption is an encryption process in which the same key is used to both encrypt and decrypt data. This type of information coding method has been used frequently in the past decade to ensure confidential communication between states and armies. Nowadays, symmetric encryption algorithms are widely applied to improve data security in various computer systems.
+Symmetric encryption process are based on only one key shared by two or more users. The same key is used to encrypt and decrypt for plain text. The encryption process consists of creating a ciphertext by passing a plaintext through an encryption algorithm called cipher.
 [[2]](https://www.binance.vision/security/what-is-symmetric-key-cryptography)
 ![sadasdas](https://user-images.githubusercontent.com/48526166/70076391-ba0dab80-160f-11ea-9f84-2c0d4e84cef3.png)
 
 
-If the encryption scheme is strong enough, the only way for a person to read or access information in the ciphertext is to use the key to decrypt it. The decryption process consists essentially of converting the encrypted text back to plain text.
-
-The security of symmetric cryptosystems is based on how difficult it is to estimate the key corresponding to the system by applying brute force. For example, it takes billions of years to estimate a 128-bit key using ordinary computer hardware. The longer the password key, the harder it is to break it. 256-bit keys are generally considered very secure and theoretically resistant to brute force attacks by quantum computers.
-Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded.[[3]](https://www.garykessler.net/library/crypto.html)
+If the encryption process is strong enough, there is only one way for people to access and read information in the ciphertext. Using the key to decrypt it. The decryption process consists essentially of converting the encrypted text back to plain text.
+The security of symmetric encryption is based on how difficult it is to estimate the key corresponding to the system by applying brute force. For example, it takes billions of years to estimate a 128-bit key using ordinary computer hardware. The longer the password key, the harder it is to break it. 256-bit keys are generally considered very secure and theoretically resistant to brute force attacks by quantum computers. Symmetric encryption has advantages over itself. Encryption and decryption are quick, easy to implement with hardware. Confidentiality of communication between the parties is ensured. The integrity of the data is ensured. The original text cannot be changed unless the encrypted text is decoded[[3]](https://www.garykessler.net/library/crypto.html)
 
 
 ## **3) Conclusion**
