@@ -40,8 +40,8 @@ In this project, we can split the file to be encrypted into 256, 512 or 1024 blo
 
 
 ## 2.5 Use Case Diagram
-![71168583-215e6900-2268-11ea-9f7e-90a5d13126d7](https://user-images.githubusercontent.com/48567869/71327773-b0e07200-251d-11ea-8fe7-7b54d6428921.png)
-![71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b](https://user-images.githubusercontent.com/48567869/71327796-0583ed00-251e-11ea-85d0-2ed28b93b4e7.png)
+![UsecaseDiagram408](https://user-images.githubusercontent.com/48526166/83287285-14b44880-a1ea-11ea-8c36-0ec5fc31cf36.png)
+
 
 # 3.Specification of Requirements
 
