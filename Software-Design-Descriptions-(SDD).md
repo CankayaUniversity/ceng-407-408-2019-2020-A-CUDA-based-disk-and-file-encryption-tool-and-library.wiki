@@ -80,18 +80,20 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 
 #### **2.1.2 AES Encryption - CTR Mode**
 The counter has the same size as the used block. The XOR operation with the block of plain text is performed on the output block from the encryptor. All encryption blocks use the same encryption key. As this mode, It will not be affected by the broken block. CTR will use the counter to be encrypted every time instead of the IV. So if you could get counter directly, you can encrypt/decrypt data in parallel. [[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
+![aesctr](https://user-images.githubusercontent.com/48526166/83219818-029ac180-a17a-11ea-9788-e20a5c5647ce.png)
 
 ### **2.2 Architecture Design** 
 
-The purpose of the system is file encryption. In doing so, we plan to encrypt files of 512, 1024, or 2048 bits using the AES encryption algorithm, which is known to be the most commonly used symmetric and block encryption. Using CUDA as an add-on for NVIDIA's C programming language for GPU / CPU, we increase the speed of file encryption and reduce the cost. If the files are small in size, we benefit from the CPU and the GPU if they are large. Using fopen (), files are initialized first. Files are saved to cache after they are encrypted.
-To read files, read block takes blocks from the cache. The files here are encrypted so we can perform decryption and access them. To write files, the write block takes blocks from the cache. The Decryption process is applied, and then the persist block updates the file.
+The working purpose of the system is file encryption. In doing so, we plan to encrypt 128, 256, 512, 1024 or 2048 bit files using the AES encryption algorithm CTR mode, which is known as the most used symmetric and block encryption. By using CUDA, which is available as an add-on on the C programming language provided by NVIDIA for GPU / CPU, we increase the speed and decrease the cost of file encryption. If the files are small, we will use the CPU. If the files are large, we will use the GPU.
+With the created menu, the file selected by the user can be encrypted using AES encryption CTR mode. If the selected file is encrypted, the file is also decrypted and made readable.
+
 
 ### **2.3 Activity Diagram** 
-![activitydiagramsas](https://user-images.githubusercontent.com/48526166/71136566-4fb35880-2216-11ea-88e1-9652b8a73ec8.png)
+![activity](https://user-images.githubusercontent.com/48526166/83219881-31189c80-a17a-11ea-8fa7-573b13e320cf.png)
 ## 3. USE CASE REALIZATIONS
-![USEcasedgrmread](https://user-images.githubusercontent.com/48526166/71168583-215e6900-2268-11ea-9f7e-90a5d13126d7.png)
+![UsecaseDiagram408](https://user-images.githubusercontent.com/48526166/83219898-3e358b80-a17a-11ea-849b-cf4d72c2df08.png)
 
-![USecasedgrmwrt](https://user-images.githubusercontent.com/48526166/71168629-3dfaa100-2268-11ea-837a-8ff74fa2fd1b.png)
+
 
 ## 4. REFERENCES
 [[1]](https://www.oksbdc.org/why-is-technology-important-in-business/) https://www.oksbdc.org/why-is-technology-important-in-business/
