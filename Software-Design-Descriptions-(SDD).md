@@ -67,7 +67,7 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 ![yeniREQUEST](https://user-images.githubusercontent.com/48526166/83219553-50fb9080-a179-11ea-8b2d-c09baab22469.png)
 
 
-#### **2.1.2  Encryption Layer**
+#### **2.1.2  Encryption Layer - AES Encryption**
 
 * AES is a symmetric encryption algorithm, that is, the same key is used for both encryption and decryption. The input and output matrices for AES must always be 128 bits, but the key length can be 128, 192 or 256 bits.
 
@@ -76,6 +76,10 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 * The AES algorithm can be considered as repetition of steps such as Add round Key, Substitute bytes, Shift rows, and Mix columns. The encrypted message is reached after 10 rounds for 128 bit AES encryption, 12 for 192 bit and 14 rounds for 256.[[3]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
 ![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
+
+
+#### **2.1.2 AES Encryption - CTR Mode**
+The counter has the same size as the used block. The XOR operation with the block of plain text is performed on the output block from the encryptor. All encryption blocks use the same encryption key. As this mode, It will not be affected by the broken block. CTR will use the counter to be encrypted every time instead of the IV. So if you could get counter directly, you can encrypt/decrypt data in parallel. [[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
 
 ### **2.2 Architecture Design** 
 
@@ -95,3 +99,5 @@ To read files, read block takes blocks from the cache. The files here are encryp
 [[2]](https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/) https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/
 
 [[3]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm) https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm
+[[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
+https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/
