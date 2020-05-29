@@ -7,7 +7,9 @@
 * ### [2.ARCHITECTURE DESIGN](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#2-ARCHITECTURE-DESIGN)
 * [2.1 Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#21-design-approach)
 * [2.1.1 Encryption/Decryption Engine Layer Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#211-Encryption-/-Decryption-Engine-Layer-Design)
-* [2.1.2 Encryption Layer](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#212-Encryption-Layer)
+* [2.1.2 Encryption Layer - AES Encryption](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#212-Encryption-Layer)
+
+* [2.1.3 AES Encryption - CTR Mode](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#213-CTR-Mode)
 
 * [2.2 Architecture Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/wiki/Software-Design-Descriptions-(SDD)/#22-Architecture-Design)
 
@@ -78,7 +80,7 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 ![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
 
 
-#### **2.1.2 AES Encryption - CTR Mode**
+#### **2.1.3 AES Encryption - CTR Mode**
 The counter has the same size as the used block. The XOR operation with the block of plain text is performed on the output block from the encryptor. All encryption blocks use the same encryption key. As this mode, It will not be affected by the broken block. CTR will use the counter to be encrypted every time instead of the IV. So if you could get counter directly, you can encrypt/decrypt data in parallel. [[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
 ![aesctr2](https://user-images.githubusercontent.com/48526166/83220040-9e2c3200-a17a-11ea-8180-47b487e26587.png)
 
