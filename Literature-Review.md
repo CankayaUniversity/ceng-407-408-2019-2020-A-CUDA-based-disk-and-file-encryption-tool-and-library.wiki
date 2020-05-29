@@ -106,13 +106,14 @@ The security of symmetric encryption is based on how difficult it is to estimate
 
 * The matrix consists of 4 rows, 4 columns, 16 divisions. Each partition occupies 8 bits of space, as there are 16 partitions corresponding to a total of 128 bits of data. Necessary actions are taken on them by thinking as messages and key status matrices to be encrypted.
 
-* The AES algorithm can be considered as repetition of steps such as Add round Key, Substitute bytes, Shift rows, and Mix columns. The encrypted message is reached after 10 rounds for 128 bit AES encryption, 12 for 192 bit and 14 rounds for 256.[[5]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
+* The AES algorithm can be considered as repetition of steps such as Add round Key, Substitute bytes, Shift rows, and Mix columns. The encrypted message is reached after 10 rounds for 128 bit AES encryption, 12 for 192 bit and 14 rounds for 256.[[4]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
 ![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
 
 
 #### **2.2.3 CTR Mode**
-The counter has the same size as the used block. The XOR operation with the block of plain text is performed on the output block from the encryptor. All encryption blocks use the same encryption key. As this mode, It will not be affected by the broken block. CTR will use the counter to be encrypted every time instead of the IV. So if you could get counter directly, you can encrypt/decrypt data in parallel. [[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
+The counter has the same size as the used block. The XOR operation with the block of plain text is performed on the output block from the encryptor. All encryption blocks use the same encryption key. As this mode, It will not be affected by the broken block. CTR will use the counter to be encrypted every time instead of the IV. So if you could get counter directly, you can encrypt/decrypt data in parallel. [[5]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
+
 ![aesctr2](https://user-images.githubusercontent.com/48526166/83220040-9e2c3200-a17a-11ea-8180-47b487e26587.png)
 
 ## **3) Conclusion**
@@ -129,5 +130,5 @@ It describes what Encryption is and what it is used for. Details and visuals abo
 
 [4] (https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
-[5] (https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
+[5] (https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
 
