@@ -106,7 +106,7 @@ The security of symmetric encryption is based on how difficult it is to estimate
 
 * The matrix consists of 4 rows, 4 columns, 16 divisions. Each partition occupies 8 bits of space, as there are 16 partitions corresponding to a total of 128 bits of data. Necessary actions are taken on them by thinking as messages and key status matrices to be encrypted.
 
-* The AES algorithm can be considered as repetition of steps such as Add round Key, Substitute bytes, Shift rows, and Mix columns. The encrypted message is reached after 10 rounds for 128 bit AES encryption, 12 for 192 bit and 14 rounds for 256.[[3]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
+* The AES algorithm can be considered as repetition of steps such as Add round Key, Substitute bytes, Shift rows, and Mix columns. The encrypted message is reached after 10 rounds for 128 bit AES encryption, 12 for 192 bit and 14 rounds for 256.[[5]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
 ![AES-Algorithm-encryption-MixColumns-Transformation-The-MixColumns-transformation-is](https://user-images.githubusercontent.com/48526166/71136729-c2bccf00-2216-11ea-8de1-868c05a6dc1c.png)
 
@@ -127,6 +127,7 @@ It describes what Encryption is and what it is used for. Details and visuals abo
 
 [3] https://www.garykessler.net/library/crypto.html
 
+[4] (https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
-
+[5] (https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm)
 
