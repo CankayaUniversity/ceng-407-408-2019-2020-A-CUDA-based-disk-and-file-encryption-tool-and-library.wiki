@@ -21,8 +21,7 @@ Nowadays, many files are shared on the internet. They must be protected and not 
 
 CUDA is a parallel computing platform and programming model that makes using a GPU for general purpose computing simple and elegant. The developer still programs in the familiar C, C++, Fortran, or an ever expanding list of supported languages, and incorporates extensions of these languages in the form of a few basic keywords.
 
-To encrypt, symmetric encryption will be applied. Symmetric encryption is the most preferred encryption model today.
-
+Symmetric encryption will be applied to encrypt. Symmetric encryption is the most preferred encryption model today. As an algorithm, we will use the CTR mode of the AES algorithm. The main reason we use CTR mode is that it enables encryption to be parallel in this mode.
 
 ### **1.1 Purpose**
 
@@ -37,16 +36,16 @@ To encrypt, symmetric encryption will be applied. Symmetric encryption is the mo
 * CUDA technology allows parallel programming because the CPU is suitable for parallel programming due to its architecture. This parallelism allows us to perform many operations at the same time and gives us great speeds when encrypt and decrypt large files. 
 
 ### **1.2 Scope**
-With this library people can encrypt their files. Because we use CUDA for GPU’s CPU. And it work faster than pc’s cpu. And this library compatible with C/C++. We will use symmetric encryption. And use AES algorithm for encryption. AES (Advanced Encryption Standard) is a standard for encryption of electronic data. AES, adopted by the US government, is also used internationally encryption (crypto) standard. It replaces DES (Data Encryption Standard). The encryption algorithm defined by AES is a symmetric-key algorithm in which the keys used for both encryption and decryption are related. The encryption and decryption keys for AES are the same.
+With this library people can encrypt their files. Because we use CUDA for GPU’s CPU. And it work faster than pc’s cpu. And this library compatible with C/C++. We will use symmetric encryption. And use AES algorithm for encryption. AES (Advanced Encryption Standard) is a standard for encryption of electronic data. AES, adopted by the US government, is also used internationally encryption (crypto) standard. It replaces DES (Data Encryption Standard). The encryption algorithm defined by AES is a symmetric-key algorithm in which the keys used for both encryption and decryption are related. The encryption and decryption keys for AES are the same. CTR mode runs the AES algorithm with a counter. The key and counter are encrypted then XOR is processed with plaintext.
 ### **1.3 Glossary**
 
 * CUDA- Compute Unified Device Architecture
 * AES- Advanced Encryption Standard(Encryption algorithm)
 * ENC-Encryption
-* DEC- Decrption
+* DEC- Decryption
 * CPU- Central Processing Unit
 * GPU- Graphics Processing Unit
-
+* CTR mode – Counter mode
 
 ### **1.4 Overview of Document**
 More detailed information of the rest of the content is clarified in the below sections. Section 2.1. is the "Design Approach" which contains information about the development methodology of the project. 
