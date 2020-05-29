@@ -80,7 +80,8 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 
 #### **2.1.2 AES Encryption - CTR Mode**
 The counter has the same size as the used block. The XOR operation with the block of plain text is performed on the output block from the encryptor. All encryption blocks use the same encryption key. As this mode, It will not be affected by the broken block. CTR will use the counter to be encrypted every time instead of the IV. So if you could get counter directly, you can encrypt/decrypt data in parallel. [[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
-![aesctr](https://user-images.githubusercontent.com/48526166/83219818-029ac180-a17a-11ea-9788-e20a5c5647ce.png)
+![aesctr2](https://user-images.githubusercontent.com/48526166/83220040-9e2c3200-a17a-11ea-8180-47b487e26587.png)
+
 
 ### **2.2 Architecture Design** 
 
@@ -101,5 +102,6 @@ With the created menu, the file selected by the user can be encrypted using AES 
 [[2]](https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/) https://mainstreetpractitioner.org/tech-topics/keeping-your-data-safe/
 
 [[3]](https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm) https://www.tutorialspoint.com/cryptography/advanced_encryption_standard.htm
+
 [[4]](https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/)
 https://www.highgo.ca/2019/08/08/the-difference-in-five-modes-in-the-aes-encryption-algorithm/
