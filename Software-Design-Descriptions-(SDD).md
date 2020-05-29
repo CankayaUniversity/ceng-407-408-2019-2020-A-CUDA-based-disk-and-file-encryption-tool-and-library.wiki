@@ -64,7 +64,7 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 
 
 #### **2.1.1 Encryption/Decryption Engine Layer Design**
-![enc-decdiagram](https://user-images.githubusercontent.com/48526166/71136461-fe0ace00-2215-11ea-952d-873115f74ca2.png)
+![yeniREQUEST](https://user-images.githubusercontent.com/48526166/83219553-50fb9080-a179-11ea-8b2d-c09baab22469.png)
 
 
 #### **2.1.2  Encryption Layer**
