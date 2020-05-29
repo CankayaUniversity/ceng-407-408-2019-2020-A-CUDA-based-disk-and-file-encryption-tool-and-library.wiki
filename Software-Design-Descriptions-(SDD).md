@@ -58,7 +58,7 @@ Section 2.3 contains the activity diagram of the project that represents the wor
 ## 2. ARCHITECTURE DESIGN
 ### **2.1 Design Approach**
 
-The aim of the project is to encrypt files fast and low cost. For this reason, our project we designed works as follows. The user should select a file using the menu provided to him. The selected file is presented as output. If the file can be read, it can encrypt. If it is unreadable, it can be decrypted. Since we use AES encryption CTR mode, our encryption process is both block and parallel. We check the file sizes. If the file size is large, we use CUDA programming. CUDA provides us with the thread structure faster encryption. We use a thread for each block. If the file is too large, it can be divided into 256-bit sizes. In this way, it can work faster. Each result is printed to an output file.
+The aim of the project is to encrypt files fast and low cost. For this reason, our project we designed works as follows. The user should select a file using the menu provided to him. The selected file is presented as output. If the file can be readable, it can encrypted. If it is unreadable, it can be decrypted. Since we use AES encryption CTR mode, our encryption process is both block and parallel. We check the file sizes. If the file size is large, we use CUDA programming. If the file size is small, we use C programming. GPU performs better on large files. The CPU performs better on smaller files. CUDA allows us to access the GPU. C programming runs on the CPU. CUDA provides us with the thread structure faster encryption. We use a thread for each block. If the file is too large, it can be divided into 256-bit sizes. In this way, it can work faster. Each result is printed to an output file.
 
 
 
