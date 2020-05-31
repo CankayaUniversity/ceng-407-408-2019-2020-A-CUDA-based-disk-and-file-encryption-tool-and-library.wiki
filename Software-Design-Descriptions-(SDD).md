@@ -92,9 +92,8 @@ With the created menu, the file selected by the user can be encrypted using AES 
 
 
 ### **2.3 Activity Diagram** 
-![activity](https://user-images.githubusercontent.com/48526166/83219881-31189c80-a17a-11ea-8fa7-573b13e320cf.png)
-## 3. USE CASE REALIZATIONS
-![UsecaseDiagram408](https://user-images.githubusercontent.com/48526166/83219898-3e358b80-a17a-11ea-849b-cf4d72c2df08.png)
+![ActivityYeni](https://user-images.githubusercontent.com/48526166/83362571-06595e80-a39b-11ea-9306-f8d1c5b82aa1.png)
+
 
 
 
