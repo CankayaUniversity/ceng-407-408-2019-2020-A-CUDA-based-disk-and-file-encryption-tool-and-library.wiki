@@ -66,7 +66,7 @@ The aim of the project is to encrypt files fast and low cost. For this reason, o
 
 
 #### **2.1.1 Encryption/Decryption Engine Layer Design**
-![yeniREQUEST](https://user-images.githubusercontent.com/48526166/83219553-50fb9080-a179-11ea-8b2d-c09baab22469.png)
+![RDYeni](https://user-images.githubusercontent.com/48526166/83362645-8d0e3b80-a39b-11ea-99e3-37dbb0d550bf.png)
 
 
 #### **2.1.2  Encryption Layer - AES Encryption**
@@ -94,6 +94,9 @@ With the created menu, the file selected by the user can be encrypted using AES 
 ### **2.3 Activity Diagram** 
 ![ActivityYeni](https://user-images.githubusercontent.com/48526166/83362571-06595e80-a39b-11ea-9306-f8d1c5b82aa1.png)
 
+## 3. USE CASE REALIZATIONS 
+
+![USEcaseYeni](https://user-images.githubusercontent.com/48526166/83362625-6d771300-a39b-11ea-9ad4-c3720e442bb3.png)
 
 
 
