@@ -1,1 +1,1 @@
-[Project_Poster.pdf](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-A-CUDA-based-disk-and-file-encryption-tool-and-library/files/4713667/Project_Poster.pdf)
+![Project_Poster_gorsel](https://user-images.githubusercontent.com/48567869/83461235-ded4c580-a470-11ea-8c78-47a65a392af0.jpg)
