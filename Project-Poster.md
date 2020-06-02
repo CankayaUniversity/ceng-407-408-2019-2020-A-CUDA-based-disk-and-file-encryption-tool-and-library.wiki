@@ -1,1 +1,1 @@
-![Project_Poster_gorsel](https://user-images.githubusercontent.com/48567869/83461235-ded4c580-a470-11ea-8c78-47a65a392af0.jpg)
+![Project_Poster](https://user-images.githubusercontent.com/48567869/83549956-c1eecf80-a50e-11ea-851e-5e81b1bf00c0.JPG)
