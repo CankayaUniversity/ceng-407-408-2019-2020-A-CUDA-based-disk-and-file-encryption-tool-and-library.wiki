@@ -19,14 +19,3 @@ For install our project:
  - sudo apt-get -y install cuda
 5. Then you need to create a text file for input,a text file for key and an text file for output to run the project.
 6. You can open the folder and can run .c and .cu files on the terminal or Nvidia NSight Eclipse Program for encryption your files.
-
-### Team Members:
-***
-
-Fatih Taşdemir c1511058@student.cankaya.edu.tr
-
-Muhammed Bera Erkaya c1511022@student.cankaya.edu.tr
-
-Emre Yüncü c1511068@student.cankaya.edu.tr
-
-Doğa Üçüncü c1411063@student.cankaya.edu.tr
