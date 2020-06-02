@@ -23,6 +23,6 @@ The files on the computer system are kept in plain form, and third parties who a
 ## **IV.** **Course Information:**
 * Unıversity: Cankaya University
 * Semester: 2019-2020 Fall
-* Course: Ceng 407-Senior Projects 
+* Course: Ceng 407-408 System Design and Development
 
 
